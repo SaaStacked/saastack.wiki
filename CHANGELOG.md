@@ -18,7 +18,7 @@ This is the CHANGELOG for the SaaStack project and is exclusively for Contributo
 
 ---
 
-## [0.0.1-prerelease] - 2023-09-13
+## [0.0.1-preview] - 2023-09-13
 
 ### Changed
 
