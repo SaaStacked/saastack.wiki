@@ -1,4 +1,4 @@
-This is the CHANGELOG for this project.
+This is the CHANGELOG for the SaaStack project and is exclusively for Contributors of this project. It is NOT to be copied as part of the template available at this project.
 
 > This change log is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
