@@ -1,17 +1,26 @@
-# Azure cost reduction
+# Azure deployment
 
 Follow the instructions in [DEPLOYMENT.md](https://github.com/jezzsantos/saastack/blob/main/docs/DEPLOYMENT.md) to setup the infrastructure in Azure or AWS.
 
-Many resources created by default in Azure are low cost, but costs per month are still in the 100's dollars per month! Too expensive to run a Demo site fulltime.
+> Note: these deployments are low-cost environments, but not the lowest cost possible.
+
+
+# Azure Demo environment (ultra low cost)
+
+Many resources created by default in Azure are low-cost, but costs per month are still in the 100's dollars per month!
+This is too expensive to run a Demo site fulltime.
+
 We need to reduce the cost even further, in this way:
 
 ### Azure SQL Server
 
-Select DTU, and move to lowest DTU units
+Do NOT use Elastic Pools, use Single Database.
+
+Select Basic (B plan), use DTU, and move to lowest DTU units, like 1.
 
 ### Azure App Services
 
-Change to a lower plan
+Change to the F1 plan, which is Free, but very limited
 
 ### Azure Service Bus
 
@@ -19,4 +28,4 @@ Change to a lower plan
 
 ### Azure Storage
 
-Use no redundancy or local redundancy
+Use no redundancy, or local redundancy LRS
