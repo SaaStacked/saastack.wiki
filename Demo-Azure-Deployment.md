@@ -16,7 +16,7 @@ We need to reduce the cost even further, in this way:
 
 Do NOT use Elastic Pools (v-Core based) pricing models, use a Single Database (DTU-based).
 
-Select Basic (B plan), use DTU, and move to lowest DTU units, like 1.
+Select Basic (B plan), use DTU, and move to lowest Data max size (like 1GB)
 
 ### Azure App Services
 
