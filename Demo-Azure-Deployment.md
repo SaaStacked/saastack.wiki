@@ -14,7 +14,7 @@ We need to reduce the cost even further, in this way:
 
 ### Azure SQL Server
 
-Do NOT use Elastic Pools, use Single Database.
+Do NOT use Elastic Pools (v-Core based) pricing models, use a Single Database (DTU-based).
 
 Select Basic (B plan), use DTU, and move to lowest DTU units, like 1.
 
@@ -24,7 +24,7 @@ Change to the F1 plan, which is Free, but very limited
 
 ### Azure Service Bus
 
-Change to a lower plan
+Change to Standard plan (minimum required for Topics)
 
 ### Azure Storage
 
