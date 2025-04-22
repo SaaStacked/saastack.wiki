@@ -18,6 +18,8 @@ Do NOT use Elastic Pools (v-Core based) pricing models, use a Single Database (D
 
 Select Basic (B plan), use DTU, and move to lowest Data max size (like 1GB)
 
+Set backup storage redundancy to Local redundancy
+
 ### Azure App Services
 
 Change to the F1 plan, which is Free, but very limited
