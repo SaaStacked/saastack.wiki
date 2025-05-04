@@ -14,10 +14,10 @@ We need to reduce the cost even further, in this way:
 
 ### Azure SQL Server
 
-1. 1. 1. Do NOT use Elastic Pools (v-Core based) pricing models, use a Single Database (DTU-based).
-1. 1. 1. Select Basic (B plan), use DTU, and move to lowest Data max size (like 1GB)
-1. 1. 1. Set backup storage redundancy to Local redundancy
-1. 1. 1. Delete the elastic pool that was created.
+1. Do NOT use Elastic Pools (v-Core based) pricing models, use a Single Database (DTU-based).
+1. Select Basic (B plan), use DTU, and move to lowest Data max size (like 1GB)
+1. Set backup storage redundancy to Local redundancy
+1. Delete the elastic pool that was created.
 
 ### Azure App Services
 
